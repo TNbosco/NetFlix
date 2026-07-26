@@ -1,0 +1,32 @@
+=== RÉSULTATS DES FORMATIONS ===
+
+Type : Formation Vidéo
+Description : Id: 1 - Code: FV-001 - [Vidéo] C# Débutant - Formateur: Nadia Tremblay - Durée: 12h - Vidéos: 25 - Accès mobile: Oui
+Prix final : 135 $
+Résumé : C# Débutant | Vidéo | Durée : 12 h | Vidéos : 25
+---------------------------------
+Type : Formation Vidéo
+Description : Id: 2 - Code: FV-002 - [Vidéo] SQL Fondamental - Formateur: Karim Bouchard - Durée: 10h - Vidéos: 18 - Accès mobile: Non
+Prix final : 100 $
+Résumé : SQL Fondamental | Vidéo | Durée : 10 h | Vidéos : 18
+---------------------------------
+Type : Formation Directe
+Description : Id: 3 - Code: FD-003 - [Directe] POO Avancée - Formateur: Sophie Gagnon - Durée: 15h - Sessions: 5 - Matériel fourni: Oui
+Prix final : 205 $
+Résumé : POO Avancée | Directe | Durée : 15 h | Sessions : 5
+---------------------------------
+Type : Formation Directe
+Description : Id: 4 - Code: FD-004 - [Directe] Développement Web - Formateur: Marc Simard - Durée: 14h - Sessions: 4 - Matériel fourni: Oui
+Prix final : 185 $
+Résumé : Développement Web | Directe | Durée : 14 h | Sessions : 4
+---------------------------------
+Type : Formation Certifiante
+Description : Id: 5 - Code: FC-005 - [Certifiante] Architecture Logicielle - Formateur: Julie Roy - Durée: 20h - Examen final: Oui - Frais de certification: 75 $
+Prix final : 295 $
+Résumé : Architecture Logicielle | Certifiante | Durée : 20 h | Examen final : Oui
+---------------------------------
+Type : Formation Certifiante
+Description : Id: 6 - Code: FC-006 - [Certifiante] Sécurité Informatique - Formateur: Olivier Martin - Durée: 18h - Examen final: Oui - Frais de certification: 80 $
+Prix final : 320 $
+Résumé : Sécurité Informatique | Certifiante | Durée : 18 h | Examen final : Oui
+---------------------------------
